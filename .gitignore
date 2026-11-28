@@ -1,0 +1,10 @@
+# Entorno y archivos temporales
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+
+# Interfaz gráfica (se sube aparte)
+interfaz_avd.py
+avd_core.py
+datos/interfaz/

@@ -1,0 +1,11 @@
+,modelo,exactitud,F1 (macro),precision (macro),sensibilidad (macro)
+todas (66),Árbol de decisión,0.846,0.845,0.856,0.846
+todas (66),Random Forest,0.915,0.916,0.924,0.915
+todas (66),SVM (RBF),0.978,0.978,0.979,0.978
+todas (66),k-NN (k=5),0.934,0.934,0.934,0.934
+todas (66),Red neuronal,0.891,0.891,0.9,0.891
+seleccionadas (10),Árbol de decisión,0.899,0.9,0.903,0.899
+seleccionadas (10),Random Forest,0.968,0.968,0.968,0.968
+seleccionadas (10),SVM (RBF),0.98,0.98,0.981,0.98
+seleccionadas (10),k-NN (k=5),0.964,0.964,0.964,0.964
+seleccionadas (10),Red neuronal,0.975,0.975,0.975,0.975

@@ -1,0 +1,2 @@
+modelo,exactitud,F1 (macro),precision (macro),sensibilidad (macro)
+SVM (RBF),0.941,0.941,0.942,0.941
